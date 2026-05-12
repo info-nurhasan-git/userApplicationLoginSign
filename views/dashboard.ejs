@@ -1,0 +1,24 @@
+<%- include('partials/header') %>
+
+<div class="card shadow p-5 text-center">
+
+    <% if(success.length > 0) { %>
+        <div class="alert alert-success">
+            <%= success %>
+        </div>
+    <% } %>
+
+    <h1>
+        Welcome <%= user.username %>
+    </h1>
+
+    <a
+        href="/logout"
+        class="btn btn-danger mt-3"
+    >
+        Logout
+    </a>
+
+</div>
+
+<%- include('partials/footer') %>
